@@ -1,0 +1,6 @@
+{
+  "name": "ARTreach Missions",
+  "description": "Premium, elegant web presence for ARTreach Missions Inc., an arts education nonprofit in Silang, Cavite, Philippines empowering communities for 24 years.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
